@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Example App",
+    "version": "1.0.0",
+    "url": "https://example.com",
+    "discord": "",
+    "tags": ["Windows", "Free"],
+    "img": "",
+    "images": [],
+    "desc": "This is an example app. Edit or delete it in the Admin panel.",
+    "new": true
+  }
+]
